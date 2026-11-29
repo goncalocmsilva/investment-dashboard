@@ -1,0 +1,26 @@
+{
+  "_como_usar": [
+    "Os candidatos a compra. O briefing diario cobre estes tickers ao lado das",
+    "posicoes de portfolio.json, e o validador rejeita qualquer item do briefing",
+    "sobre um ticker que nao esteja num dos dois ficheiros.",
+    "",
+    "'porque' e a tese em UMA frase, sem mencionar preco. Se nao a conseguires",
+    "escrever, o nome ainda nao e candidato: e curiosidade.",
+    "",
+    "'metrica' e o numero que mede este negocio (AFFO para um REIT, comparable",
+    "sales para retalho, volume organico para consumo). O briefing usa-a para",
+    "nao comentar a metrica errada.",
+    "",
+    "'cairia_se' e o que teria de acontecer para sair da lista. Escrever isto",
+    "antes de comprar e o que distingue tese de narrativa."
+  ],
+  "candidatos": [],
+  "_exemplo": {
+    "ticker": "JNJ",
+    "nome": "Johnson & Johnson",
+    "porque": "Carteira de farmaceutica e dispositivos medicos com 60 anos de subidas de dividendo e procura pouco sensivel ao ciclo.",
+    "metrica": "crescimento de vendas operacional e cobertura do dividendo pelo free cash flow",
+    "cairia_se": "o pipeline parar de repor as patentes que expiram, ou o litigio de talco passar a comprometer o balanco",
+    "desde": "2026-11-10"
+  }
+}

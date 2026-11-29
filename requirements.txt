@@ -1,0 +1,10 @@
+streamlit>=1.36
+google-generativeai>=0.8
+plotly>=5.22
+python-dotenv>=1.0
+yfinance>=0.2.40
+requests>=2.31
+openpyxl>=3.1
+pywebview>=5.0
+fastapi>=0.115
+uvicorn[standard]>=0.30

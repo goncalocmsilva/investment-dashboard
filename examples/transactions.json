@@ -1,0 +1,36 @@
+{
+  "gerado_em": "2026-01-31 12:00",
+  "fonte": "exemplo ficticio",
+  "depositos": [
+    {"id": "d1", "data": "2025-10-01", "tipo": "deposit", "valor": 300.0},
+    {"id": "d2", "data": "2025-11-01", "tipo": "deposit", "valor": 300.0},
+    {"id": "d3", "data": "2025-12-01", "tipo": "deposit", "valor": 300.0}
+  ],
+  "por_ticker": {
+    "AAPL": {
+      "nome": "Apple Inc.",
+      "compras": [{"id": "c1", "data": "2025-10-02", "qtd": 2.0, "preco": 180.0, "custo_eur": 310.0}],
+      "vendas": [], "dividendos": [], "impostos": [],
+      "total_investido_eur": 310.0, "total_vendido_eur": 0, "qtd_comprada": 2.0,
+      "div_bruto_eur": 0.0, "imposto_eur": 0.0, "div_liquido_eur": 0.0
+    },
+    "KO": {
+      "nome": "The Coca-Cola Company",
+      "compras": [{"id": "c2", "data": "2025-11-03", "qtd": 5.0, "preco": 60.0, "custo_eur": 258.0}],
+      "vendas": [],
+      "dividendos": [{"id": "v1", "data": "2025-12-15", "valor_eur": 2.2}],
+      "impostos": [{"id": "t1", "data": "2025-12-15", "valor_eur": 0.33}],
+      "total_investido_eur": 258.0, "total_vendido_eur": 0, "qtd_comprada": 5.0,
+      "div_bruto_eur": 2.2, "imposto_eur": 0.33, "div_liquido_eur": 1.87
+    },
+    "O": {
+      "nome": "Realty Income Corporation",
+      "compras": [{"id": "c3", "data": "2025-12-02", "qtd": 6.0, "preco": 55.0, "custo_eur": 284.0}],
+      "vendas": [],
+      "dividendos": [{"id": "v2", "data": "2026-01-15", "valor_eur": 1.38}],
+      "impostos": [{"id": "t2", "data": "2026-01-15", "valor_eur": 0.21}],
+      "total_investido_eur": 284.0, "total_vendido_eur": 0, "qtd_comprada": 6.0,
+      "div_bruto_eur": 1.38, "imposto_eur": 0.21, "div_liquido_eur": 1.17
+    }
+  }
+}

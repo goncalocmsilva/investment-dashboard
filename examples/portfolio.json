@@ -1,0 +1,19 @@
+{
+  "holdings": [
+    {"ticker": "AAPL", "asset_class": "stock", "shares": 2.0, "avg_cost": 180.0, "current_price": 180.0},
+    {"ticker": "KO", "asset_class": "stock", "shares": 5.0, "avg_cost": 60.0, "current_price": 60.0},
+    {"ticker": "O", "asset_class": "stock", "shares": 6.0, "avg_cost": 55.0, "current_price": 55.0}
+  ],
+  "cash_usd": 50.0,
+  "context": {
+    "age": 25,
+    "country": "Portugal",
+    "reporting_currency": "EUR",
+    "income_source": "salary",
+    "goals": "Example profile: long-term dividend growth",
+    "risk_tolerance": "medium",
+    "time_horizon": "10+ years",
+    "current_advisor_offer": "none",
+    "notes": "Fictional example data. Replace with your own portfolio."
+  }
+}
